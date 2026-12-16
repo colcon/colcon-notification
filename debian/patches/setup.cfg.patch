@@ -4,7 +4,7 @@ Author: Dirk Thomas <web@dirk-thomas.net>
 
 --- setup.cfg	2019-06-04 20:00:00.000000000 -0800
 +++ setup.cfg.patched	2019-06-04 20:00:00.000000000 -0800
-@@ -49,18 +49,19 @@
+@@ -49,19 +49,20 @@
  	pytest-cov
  	scspell3k>=2.2
  
@@ -15,11 +15,12 @@ Author: Dirk Thomas <web@dirk-thomas.net>
 -share/colcon_notification/colcon_terminal_notifier.app/Contents/MacOS = 
 -	colcon_terminal_notifier.app/Contents/MacOS/colcon_terminal_notifier
 -share/colcon_notification/colcon_terminal_notifier.app/Contents/Resources = 
+-	colcon_terminal_notifier.app/Contents/Resources/LICENSE-terminal-notifier.md
 -	colcon_terminal_notifier.app/Contents/Resources/colcon.icns
 -share/colcon_notification/colcon_terminal_notifier.app/Contents/Resources/en.lproj = 
--	colcon_terminal_notifier.app/Contents/Resources/en.lproj/Credits.rtf
 -	colcon_terminal_notifier.app/Contents/Resources/en.lproj/InfoPlist.strings
--	colcon_terminal_notifier.app/Contents/Resources/en.lproj/MainMenu.nib
+-share/colcon_notification/colcon_terminal_notifier.app/Contents/_CodeSignature = 
+-	colcon_terminal_notifier.app/Contents/_CodeSignature/CodeResources
 +# the Debian package doesn't need the colcon_terminal_notifier.app
 +# [options.data_files]
 +# share/colcon_notification/colcon_terminal_notifier.app/Contents = 
@@ -28,11 +29,12 @@ Author: Dirk Thomas <web@dirk-thomas.net>
 +# share/colcon_notification/colcon_terminal_notifier.app/Contents/MacOS = 
 +# 	colcon_terminal_notifier.app/Contents/MacOS/colcon_terminal_notifier
 +# share/colcon_notification/colcon_terminal_notifier.app/Contents/Resources = 
++# 	colcon_terminal_notifier.app/Contents/Resources/LICENSE-terminal-notifier.md
 +# 	colcon_terminal_notifier.app/Contents/Resources/colcon.icns
 +# share/colcon_notification/colcon_terminal_notifier.app/Contents/Resources/en.lproj = 
-+# 	colcon_terminal_notifier.app/Contents/Resources/en.lproj/Credits.rtf
 +# 	colcon_terminal_notifier.app/Contents/Resources/en.lproj/InfoPlist.strings
-+# 	colcon_terminal_notifier.app/Contents/Resources/en.lproj/MainMenu.nib
++# share/colcon_notification/colcon_terminal_notifier.app/Contents/_CodeSignature = 
++# 	colcon_terminal_notifier.app/Contents/_CodeSignature/CodeResources
  
  [tool:pytest]
  filterwarnings = 
